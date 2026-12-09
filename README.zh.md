@@ -165,4 +165,4 @@ advisor 可以读取一局的内容,但不能改变故事.
 
 ## License
 
-MIT,见 [LICENSE](./LICENSE).
+MIT,见 [LICENSE](./LICENSE). AI 生成的图像素材说明见 [NOTICE.md](./NOTICE.md).

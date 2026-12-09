@@ -182,4 +182,4 @@ but cannot change the story.
 
 ## License
 
-MIT. See [LICENSE](./LICENSE).
+MIT. See [LICENSE](./LICENSE). AI-generated visual assets: see [NOTICE.md](./NOTICE.md).
